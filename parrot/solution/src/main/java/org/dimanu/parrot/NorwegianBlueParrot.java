@@ -1,6 +1,7 @@
 package org.dimanu.parrot;
 
 public class NorwegianBlueParrot extends Parrot {
+    protected static final double BASE_SPEED = 12.0;
     private final double voltage;
     private final boolean isNailed;
 
