@@ -1,8 +1,12 @@
 package org.dimanu.parrot;
 
 public class NorwegianBlueParrot extends Parrot {
+    private final double voltage;
+    private final boolean isNailed;
+
     public NorwegianBlueParrot(double voltage, boolean isNailed) {
-        super(voltage, isNailed);
+        this.voltage = voltage;
+        this.isNailed = isNailed;
     }
 
     @Override
