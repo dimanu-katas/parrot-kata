@@ -26,7 +26,7 @@ public class Parrot {
         if (type == ParrotType.NORWEGIAN_BLUE){
             return new NorwegianBlueParrot(type, numberOfCoconuts, voltage, isNailed);
         }
-        return new Parrot(type, numberOfCoconuts, voltage, isNailed);
+        throw new IllegalArgumentException("Unknown parrot type: " + type);
     }
 
     public double getSpeed() {
