@@ -2,6 +2,8 @@ package org.dimanu.parrot;
 
 public class Parrot {
 
+    protected static final double BASE_SPEED = 12.0;
+
     private final ParrotType type;
     private final int numberOfCoconuts;
     private final double voltage;
@@ -20,22 +22,18 @@ public class Parrot {
 
     public double getSpeed() {
         return switch (type) {
-            case EUROPEAN -> getBaseSpeed();
-            case AFRICAN -> Math.max(0, getBaseSpeed() - getLoadFactor() * numberOfCoconuts);
+            case EUROPEAN -> BASE_SPEED;
+            case AFRICAN -> Math.max(0, BASE_SPEED - getLoadFactor() * numberOfCoconuts);
             case NORWEGIAN_BLUE -> (isNailed) ? 0 : getBaseSpeed(voltage);
         };
     }
 
     private double getBaseSpeed(double voltage) {
-        return Math.min(24.0, voltage * getBaseSpeed());
+        return Math.min(24.0, voltage * BASE_SPEED);
     }
 
     private double getLoadFactor() {
         return 9.0;
-    }
-
-    private double getBaseSpeed() {
-        return 12.0;
     }
 
     public String getCry() {
