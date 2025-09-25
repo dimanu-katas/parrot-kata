@@ -17,6 +17,9 @@ public class Parrot {
     }
 
     public static Parrot createParrot(ParrotType type, int numberOfCoconuts, double voltage, boolean isNailed) {
+        if (type == ParrotType.EUROPEAN){
+            return new EuropeanParrot(type, numberOfCoconuts, voltage, isNailed);
+        }
         return new Parrot(type, numberOfCoconuts, voltage, isNailed);
     }
 
