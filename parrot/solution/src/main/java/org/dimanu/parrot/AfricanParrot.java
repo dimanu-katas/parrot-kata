@@ -13,4 +13,12 @@ public class AfricanParrot extends Parrot {
         return Math.max(0, BASE_SPEED - LOAD_FACTOR * numberOfCoconuts);
     }
 
+    @Override
+    public String getCry() {
+        return switch (type) {
+            case EUROPEAN -> "Sqoork!";
+            case AFRICAN -> "Sqaark!";
+            case NORWEGIAN_BLUE -> voltage > 0 ? "Bzzzzzz" : "...";
+        };
+    }
 }

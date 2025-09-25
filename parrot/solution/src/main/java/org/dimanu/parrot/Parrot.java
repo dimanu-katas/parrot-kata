@@ -31,11 +31,5 @@ public abstract class Parrot {
 
     public abstract double getSpeed();
 
-    public String getCry() {
-        return switch (type) {
-            case EUROPEAN -> "Sqoork!";
-            case AFRICAN -> "Sqaark!";
-            case NORWEGIAN_BLUE -> voltage > 0 ? "Bzzzzzz" : "...";
-        };
-    }
+    public abstract String getCry();
 }

@@ -14,4 +14,12 @@ public class NorwegianBlueParrot extends Parrot {
         return Math.min(24.0, voltage * BASE_SPEED);
     }
 
+    @Override
+    public String getCry() {
+        return switch (type) {
+            case EUROPEAN -> "Sqoork!";
+            case AFRICAN -> "Sqaark!";
+            case NORWEGIAN_BLUE -> voltage > 0 ? "Bzzzzzz" : "...";
+        };
+    }
 }

@@ -10,4 +10,12 @@ public class EuropeanParrot extends Parrot {
         return BASE_SPEED;
     }
 
+    @Override
+    public String getCry() {
+        return switch (type) {
+            case EUROPEAN -> "Sqoork!";
+            case AFRICAN -> "Sqaark!";
+            case NORWEGIAN_BLUE -> voltage > 0 ? "Bzzzzzz" : "...";
+        };
+    }
 }
