@@ -4,7 +4,7 @@ public abstract class Parrot {
 
     protected static final double BASE_SPEED = 12.0;
 
-    public static Parrot createParrot(ParrotType type, int numberOfCoconuts, double voltage, boolean isNailed) {
+    public static Parrot create(ParrotType type, int numberOfCoconuts, double voltage, boolean isNailed) {
         return switch (type) {
             case EUROPEAN -> new EuropeanParrot();
             case AFRICAN -> new AfricanParrot(numberOfCoconuts);

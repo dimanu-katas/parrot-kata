@@ -8,65 +8,65 @@ class ParrotShould {
 
     @Test
     void getSpeedOfEuropeanParrot() {
-        Parrot parrot = Parrot.createParrot(ParrotType.EUROPEAN, 0, 0, false);
+        Parrot parrot = Parrot.create(ParrotType.EUROPEAN, 0, 0, false);
         assertEquals(12.0, parrot.getSpeed(), 0.0);
     }
     @Test
     void getSpeedOfAfricanParrot_With_One_Coconut() {
-        Parrot parrot = Parrot.createParrot(ParrotType.AFRICAN, 1, 0, false);
+        Parrot parrot = Parrot.create(ParrotType.AFRICAN, 1, 0, false);
         assertEquals(3.0, parrot.getSpeed(), 0.0);
     }
 
     @Test
     void getSpeedOfAfricanParrot_With_Two_Coconuts() {
-        Parrot parrot = Parrot.createParrot(ParrotType.AFRICAN, 2, 0, false);
+        Parrot parrot = Parrot.create(ParrotType.AFRICAN, 2, 0, false);
         assertEquals(0.0, parrot.getSpeed(), 0.0);
     }
 
     @Test
     void getSpeedOfAfricanParrot_With_No_Coconuts() {
-        Parrot parrot = Parrot.createParrot(ParrotType.AFRICAN, 0, 0, false);
+        Parrot parrot = Parrot.create(ParrotType.AFRICAN, 0, 0, false);
         assertEquals(12.0, parrot.getSpeed(), 0.0);
     }
 
     @Test
     void getSpeedNorwegianBlueParrot_nailed() {
-        Parrot parrot = Parrot.createParrot(ParrotType.NORWEGIAN_BLUE, 0, 1.5, true);
+        Parrot parrot = Parrot.create(ParrotType.NORWEGIAN_BLUE, 0, 1.5, true);
         assertEquals(0.0, parrot.getSpeed(), 0.0);
     }
 
     @Test
     void getSpeedNorwegianBlueParrot_not_nailed() {
-        Parrot parrot = Parrot.createParrot(ParrotType.NORWEGIAN_BLUE, 0, 1.5, false);
+        Parrot parrot = Parrot.create(ParrotType.NORWEGIAN_BLUE, 0, 1.5, false);
         assertEquals(18.0, parrot.getSpeed(), 0.0);
     }
 
     @Test
     void getSpeedNorwegianBlueParrot_not_nailed_high_voltage() {
-        Parrot parrot = Parrot.createParrot(ParrotType.NORWEGIAN_BLUE, 0, 4, false);
+        Parrot parrot = Parrot.create(ParrotType.NORWEGIAN_BLUE, 0, 4, false);
         assertEquals(24.0, parrot.getSpeed(), 0.0);
     }
 
     @Test
     void getCryOfEuropeanParrot() {
-        Parrot parrot = Parrot.createParrot(ParrotType.EUROPEAN, 0, 0, false);
+        Parrot parrot = Parrot.create(ParrotType.EUROPEAN, 0, 0, false);
         assertEquals("Sqoork!", parrot.getCry());
     }
 
     @Test
     void getCryOfAfricanParrot() {
-        Parrot parrot = Parrot.createParrot(ParrotType.AFRICAN, 1, 0, false);
+        Parrot parrot = Parrot.create(ParrotType.AFRICAN, 1, 0, false);
         assertEquals("Sqaark!", parrot.getCry());
     }
     @Test
     void getCryOfNorwegianBlueHighVoltage() {
-        Parrot parrot = Parrot.createParrot(ParrotType.NORWEGIAN_BLUE, 0, 4, false);
+        Parrot parrot = Parrot.create(ParrotType.NORWEGIAN_BLUE, 0, 4, false);
         assertEquals("Bzzzzzz", parrot.getCry());
     }
 
     @Test
     void getCryOfNorwegianBlueNoVoltage() {
-        Parrot parrot = Parrot.createParrot(ParrotType.NORWEGIAN_BLUE, 0, 0, false);
+        Parrot parrot = Parrot.create(ParrotType.NORWEGIAN_BLUE, 0, 0, false);
         assertEquals("...", parrot.getCry());
     }
 }
