@@ -20,6 +20,9 @@ public class Parrot {
         if (type == ParrotType.EUROPEAN){
             return new EuropeanParrot(type, numberOfCoconuts, voltage, isNailed);
         }
+        if (type == ParrotType.AFRICAN){
+            return new AfricanParrot(type, numberOfCoconuts, voltage, isNailed);
+        }
         return new Parrot(type, numberOfCoconuts, voltage, isNailed);
     }
 
