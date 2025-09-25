@@ -2,6 +2,10 @@ package org.dimanu.parrot;
 
 public class NorwegianBlueParrot extends Parrot {
     protected static final double BASE_SPEED = 12.0;
+    public static final int MIN_SPEED = 0;
+    public static final double MAX_SPEED = 24.0;
+    public static final int MIN_VOLTAGE = 0;
+
     private final double voltage;
     private final boolean isNailed;
 
@@ -12,15 +16,15 @@ public class NorwegianBlueParrot extends Parrot {
 
     @Override
     public double getSpeed() {
-        return (isNailed) ? 0 : getBaseSpeed(voltage);
+        return (isNailed) ? MIN_SPEED : getBaseSpeed(voltage);
     }
 
     private double getBaseSpeed(double voltage) {
-        return Math.min(24.0, voltage * BASE_SPEED);
+        return Math.min(MAX_SPEED, voltage * BASE_SPEED);
     }
 
     @Override
     public String getCry() {
-        return voltage > 0 ? "Bzzzzzz" : "...";
+        return voltage > MIN_VOLTAGE ? "Bzzzzzz" : "...";
     }
 }
