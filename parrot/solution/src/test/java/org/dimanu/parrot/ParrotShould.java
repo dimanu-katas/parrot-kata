@@ -7,44 +7,44 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 class ParrotShould {
 
     @Test
-    void getSpeedOfEuropeanParrot() {
+    void calculateSpeedOfEuropeanParrot() {
         Parrot parrot = Parrot.create(ParrotType.EUROPEAN, 0, 0, false);
-        assertEquals(12.0, parrot.getSpeed(), 0.0);
+        assertEquals(12.0, parrot.calculateSpeed(), 0.0);
     }
     @Test
-    void getSpeedOfAfricanParrot_With_One_Coconut() {
+    void calculateSpeedOfAfricanParrot_With_One_Coconut() {
         Parrot parrot = Parrot.create(ParrotType.AFRICAN, 1, 0, false);
-        assertEquals(3.0, parrot.getSpeed(), 0.0);
+        assertEquals(3.0, parrot.calculateSpeed(), 0.0);
     }
 
     @Test
-    void getSpeedOfAfricanParrot_With_Two_Coconuts() {
+    void calculateSpeedOfAfricanParrot_With_Two_Coconuts() {
         Parrot parrot = Parrot.create(ParrotType.AFRICAN, 2, 0, false);
-        assertEquals(0.0, parrot.getSpeed(), 0.0);
+        assertEquals(0.0, parrot.calculateSpeed(), 0.0);
     }
 
     @Test
-    void getSpeedOfAfricanParrot_With_No_Coconuts() {
+    void calculateSpeedOfAfricanParrot_With_No_Coconuts() {
         Parrot parrot = Parrot.create(ParrotType.AFRICAN, 0, 0, false);
-        assertEquals(12.0, parrot.getSpeed(), 0.0);
+        assertEquals(12.0, parrot.calculateSpeed(), 0.0);
     }
 
     @Test
-    void getSpeedNorwegianBlueParrot_nailed() {
+    void calculateSpeedNorwegianBlueParrot_nailed() {
         Parrot parrot = Parrot.create(ParrotType.NORWEGIAN_BLUE, 0, 1.5, true);
-        assertEquals(0.0, parrot.getSpeed(), 0.0);
+        assertEquals(0.0, parrot.calculateSpeed(), 0.0);
     }
 
     @Test
-    void getSpeedNorwegianBlueParrot_not_nailed() {
+    void calculateSpeedNorwegianBlueParrot_not_nailed() {
         Parrot parrot = Parrot.create(ParrotType.NORWEGIAN_BLUE, 0, 1.5, false);
-        assertEquals(18.0, parrot.getSpeed(), 0.0);
+        assertEquals(18.0, parrot.calculateSpeed(), 0.0);
     }
 
     @Test
-    void getSpeedNorwegianBlueParrot_not_nailed_high_voltage() {
+    void calculateSpeedNorwegianBlueParrot_not_nailed_high_voltage() {
         Parrot parrot = Parrot.create(ParrotType.NORWEGIAN_BLUE, 0, 4, false);
-        assertEquals(24.0, parrot.getSpeed(), 0.0);
+        assertEquals(24.0, parrot.calculateSpeed(), 0.0);
     }
 
     @Test

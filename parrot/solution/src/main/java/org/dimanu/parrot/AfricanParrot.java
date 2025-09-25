@@ -13,7 +13,7 @@ public class AfricanParrot extends Parrot {
     }
 
     @Override
-    public double getSpeed() {
+    public double calculateSpeed() {
         return Math.max(MIN_SPEED, BASE_SPEED - LOAD_FACTOR * numberOfCoconuts);
     }
 

@@ -15,7 +15,7 @@ public class NorwegianBlueParrot extends Parrot {
     }
 
     @Override
-    public double getSpeed() {
+    public double calculateSpeed() {
         return (isNailed) ? MIN_SPEED : getBaseSpeed(voltage);
     }
 
