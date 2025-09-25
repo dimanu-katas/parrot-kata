@@ -18,7 +18,7 @@ public class AfricanParrot extends Parrot {
     }
 
     @Override
-    public String getCry() {
+    public String cry() {
         return "Sqaark!";
     }
 }

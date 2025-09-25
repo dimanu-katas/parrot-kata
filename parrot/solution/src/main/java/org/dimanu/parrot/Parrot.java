@@ -13,5 +13,5 @@ public abstract class Parrot {
 
     public abstract double calculateSpeed();
 
-    public abstract String getCry();
+    public abstract String cry();
 }

@@ -10,7 +10,7 @@ public class EuropeanParrot extends Parrot {
     }
 
     @Override
-    public String getCry() {
+    public String cry() {
         return "Sqoork!";
     }
 }

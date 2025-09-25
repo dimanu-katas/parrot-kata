@@ -50,23 +50,23 @@ class ParrotShould {
     @Test
     void getCryOfEuropeanParrot() {
         Parrot parrot = Parrot.create(ParrotType.EUROPEAN, 0, 0, false);
-        assertEquals("Sqoork!", parrot.getCry());
+        assertEquals("Sqoork!", parrot.cry());
     }
 
     @Test
     void getCryOfAfricanParrot() {
         Parrot parrot = Parrot.create(ParrotType.AFRICAN, 1, 0, false);
-        assertEquals("Sqaark!", parrot.getCry());
+        assertEquals("Sqaark!", parrot.cry());
     }
     @Test
     void getCryOfNorwegianBlueHighVoltage() {
         Parrot parrot = Parrot.create(ParrotType.NORWEGIAN_BLUE, 0, 4, false);
-        assertEquals("Bzzzzzz", parrot.getCry());
+        assertEquals("Bzzzzzz", parrot.cry());
     }
 
     @Test
     void getCryOfNorwegianBlueNoVoltage() {
         Parrot parrot = Parrot.create(ParrotType.NORWEGIAN_BLUE, 0, 0, false);
-        assertEquals("...", parrot.getCry());
+        assertEquals("...", parrot.cry());
     }
 }

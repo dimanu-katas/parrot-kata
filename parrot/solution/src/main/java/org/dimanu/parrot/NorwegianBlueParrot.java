@@ -24,7 +24,7 @@ public class NorwegianBlueParrot extends Parrot {
     }
 
     @Override
-    public String getCry() {
+    public String cry() {
         return voltage > MIN_VOLTAGE ? "Bzzzzzz" : "...";
     }
 }
