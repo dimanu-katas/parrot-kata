@@ -18,13 +18,13 @@ public class Parrot {
 
     public static Parrot createParrot(ParrotType type, int numberOfCoconuts, double voltage, boolean isNailed) {
         if (type == ParrotType.EUROPEAN){
-            return new EuropeanParrot(type, numberOfCoconuts, voltage, isNailed);
+            return new EuropeanParrot(numberOfCoconuts, voltage, isNailed);
         }
         if (type == ParrotType.AFRICAN){
-            return new AfricanParrot(type, numberOfCoconuts, voltage, isNailed);
+            return new AfricanParrot(numberOfCoconuts, voltage, isNailed);
         }
         if (type == ParrotType.NORWEGIAN_BLUE){
-            return new NorwegianBlueParrot(type, numberOfCoconuts, voltage, isNailed);
+            return new NorwegianBlueParrot(numberOfCoconuts, voltage, isNailed);
         }
         throw new IllegalArgumentException("Unknown parrot type: " + type);
     }
