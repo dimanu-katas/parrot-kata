@@ -4,13 +4,11 @@ public abstract class Parrot {
 
     protected static final double BASE_SPEED = 12.0;
 
-    protected final ParrotType type;
     protected final int numberOfCoconuts;
     protected final double voltage;
     protected final boolean isNailed;
 
-    public Parrot(ParrotType type, int numberOfCoconuts, double voltage, boolean isNailed) {
-        this.type = type;
+    public Parrot(int numberOfCoconuts, double voltage, boolean isNailed) {
         this.numberOfCoconuts = numberOfCoconuts;
         this.voltage = voltage;
         this.isNailed = isNailed;
