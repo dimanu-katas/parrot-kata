@@ -16,10 +16,10 @@ public class NorwegianBlueParrot extends Parrot {
 
     @Override
     public double calculateSpeed() {
-        return (isNailed) ? MIN_SPEED : getBaseSpeed(voltage);
+        return (isNailed) ? MIN_SPEED : calculateSpeedBasedOnVoltage(voltage);
     }
 
-    private double getBaseSpeed(double voltage) {
+    private double calculateSpeedBasedOnVoltage(double voltage) {
         return Math.min(MAX_SPEED, voltage * BASE_SPEED);
     }
 
