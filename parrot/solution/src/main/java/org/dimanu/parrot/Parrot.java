@@ -14,6 +14,10 @@ public class Parrot {
         this.isNailed = isNailed;
     }
 
+    public static Parrot createParrot(ParrotType type, int numberOfCoconuts, double voltage, boolean isNailed) {
+        return new Parrot(type, numberOfCoconuts, voltage, isNailed);
+    }
+
     public double getSpeed() {
         return switch (type) {
             case EUROPEAN -> getBaseSpeed();
