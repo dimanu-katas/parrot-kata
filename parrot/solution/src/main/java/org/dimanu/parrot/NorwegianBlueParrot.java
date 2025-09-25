@@ -1,10 +1,10 @@
 package org.dimanu.parrot;
 
 public class NorwegianBlueParrot extends Parrot {
-    protected static final double BASE_SPEED = 12.0;
-    public static final int MIN_SPEED = 0;
-    public static final double MAX_SPEED = 24.0;
-    public static final int MIN_VOLTAGE = 0;
+    private static final double BASE_SPEED = 12.0;
+    private static final int MIN_SPEED = 0;
+    private static final double MAX_SPEED = 24.0;
+    private static final int MIN_VOLTAGE = 0;
 
     private final double voltage;
     private final boolean isNailed;
