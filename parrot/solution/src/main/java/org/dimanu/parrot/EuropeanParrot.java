@@ -7,18 +7,7 @@ public class EuropeanParrot extends Parrot {
 
     @Override
     public double getSpeed() {
-        return switch (type) {
-            case EUROPEAN -> BASE_SPEED;
-            case AFRICAN -> Math.max(0, BASE_SPEED - getLoadFactor() * numberOfCoconuts);
-            case NORWEGIAN_BLUE -> (isNailed) ? 0 : getBaseSpeed(voltage);
-        };
+        return BASE_SPEED;
     }
 
-    private double getBaseSpeed(double voltage) {
-        return Math.min(24.0, voltage * BASE_SPEED);
-    }
-
-    private double getLoadFactor() {
-        return 9.0;
-    }
 }
